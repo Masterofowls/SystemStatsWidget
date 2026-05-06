@@ -1,4 +1,4 @@
-package com.systemstatswidget
+package com.sysstats.widget
 
 import android.os.Build
 import android.os.Bundle

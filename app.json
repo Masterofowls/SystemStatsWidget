@@ -1,7 +1,38 @@
 {
   "expo": {
-    "name": "SystemStatsWidget",
+    "name": "SysStats",
     "slug": "SystemStatsWidget",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.sysstats.widget",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#12122a"
+      },
+      "permissions": []
+    },
+    "plugins": [
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "StatsWidget",
+              "label": "System Stats",
+              "minWidth": "250dp",
+              "minHeight": "120dp",
+              "targetWidth": "250dp",
+              "targetHeight": "120dp",
+              "description": "CPU, RAM & temperature — tap to refresh",
+              "updatePeriodMillis": 0,
+              "resizeMode": "horizontal|vertical",
+              "widgetCategory": "home_screen"
+            }
+          ]
+        }
+      ]
+    ]
   }
 }

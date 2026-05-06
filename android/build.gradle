@@ -20,5 +20,14 @@ allprojects {
   }
 }
 
+// Force SDK 35 — android-36.jar is incompatible with the native ARM64 aapt2 on this device
+ext {
+    compileSdkVersion = 35
+    targetSdkVersion = 35
+    minSdkVersion = 24
+    buildToolsVersion = "35.0.1"
+    ndkVersion = "29.0.14206865"
+}
+
 apply plugin: "expo-root-project"
 apply plugin: "com.facebook.react.rootproject"

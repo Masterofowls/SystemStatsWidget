@@ -17,6 +17,14 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
+# Android builds
+android/build/
+android/app/build/
+android/.gradle/
+android/app/.cxx/
+modules/**/build/
+modules/**/.gradle/
+
 # Metro
 .metro-health-check*
 

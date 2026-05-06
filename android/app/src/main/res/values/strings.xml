@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">SystemStatsWidget</string>
+  <string name="app_name">SysStats</string>
+  <string name="widget_statswidget_description" translatable="false">CPU, RAM &amp; temperature — tap to refresh</string>
 </resources>

@@ -31,9 +31,11 @@ extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
 }
 expoAutolinking.useExpoModules()
 
-rootProject.name = 'SystemStatsWidget'
+rootProject.name = 'SysStats'
 
 expoAutolinking.useExpoVersionCatalog()
 
 include ':app'
+include ':system-stats'
+project(':system-stats').projectDir = new File(rootProject.projectDir, '../modules/system-stats/android')
 includeBuild(expoAutolinking.reactNativeGradlePlugin)
